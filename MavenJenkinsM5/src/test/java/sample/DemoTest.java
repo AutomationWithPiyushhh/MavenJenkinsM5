@@ -1,10 +1,15 @@
 package sample;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.annotations.Test;
 
 public class DemoTest {
-	public static void main(String[] args) {
-		WebDriver driver = new EdgeDriver();
+	@Test
+	public void case2() {
+		System.out.println("this is case 2");
+	}
+
+	@Test
+	public void case22() {
+		System.out.println("this is case 22");
 	}
 }
